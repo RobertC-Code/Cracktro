@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cracktro Csipai", "Cracktro Csipai\Cracktro Csipai.csproj", "{FAB16EFA-6323-40E7-B15E-0FE364D8CEFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAB16EFA-6323-40E7-B15E-0FE364D8CEFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAB16EFA-6323-40E7-B15E-0FE364D8CEFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAB16EFA-6323-40E7-B15E-0FE364D8CEFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAB16EFA-6323-40E7-B15E-0FE364D8CEFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36F4BE93-EB74-4CF9-B66E-2E51C02BA5A9}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Cracktro Csipai/1.0.0": {
+        "runtime": {
+          "Cracktro Csipai.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cracktro Csipai/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

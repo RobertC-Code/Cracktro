@@ -1,0 +1,34 @@
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.exe
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.deps.json
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.runtimeconfig.json
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.dll
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.pdb
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro_Csipai.Form1.resources
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.csproj.GenerateResource.cache
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.AssemblyInfoInputs.cache
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.AssemblyInfo.cs
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.csproj.CoreCompileInputs.cache
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.dll
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\refint\Cracktro Csipai.dll
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.pdb
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.genruntimeconfig.cache
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\ref\Cracktro Csipai.dll
+C:\Users\CsipaiRo\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro_Csipai.Properties.Resources.resources
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.exe
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.deps.json
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.runtimeconfig.json
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.dll
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\bin\Debug\net8.0-windows\Cracktro Csipai.pdb
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro_Csipai.Form1.resources
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro_Csipai.Properties.Resources.resources
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.csproj.GenerateResource.cache
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.GeneratedMSBuildEditorConfig.editorconfig
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.AssemblyInfoInputs.cache
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.AssemblyInfo.cs
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.csproj.CoreCompileInputs.cache
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.dll
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\refint\Cracktro Csipai.dll
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.pdb
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\Cracktro Csipai.genruntimeconfig.cache
+H:\source\repos\Cracktro Csipai\Cracktro Csipai\obj\Debug\net8.0-windows\ref\Cracktro Csipai.dll
